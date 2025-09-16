@@ -1,0 +1,84 @@
+:root{ 
+    --cor1: #feb2b2;
+    --cor2: #FF1493;
+    --cor3: #C71585;
+    --cor4: #FFD700;
+    --cor5: #F0E68C;
+}
+body {
+  background-color: var(--cor1);
+}
+.headerfooter {
+  display: flex;
+  background-color: lightblue;
+  border: solid 1px black;
+  width: 90%;
+  margin: auto;
+ 
+}
+#imglogo {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  margin: auto;
+  margin-top: 10px;
+  margin-bottom: 10px;
+
+}
+.menu{
+    border: solid 1px black;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: var();
+}
+.menu:houver{
+    background-color: var(--cor5);
+    transition:0.5s;
+    border:none
+}
+#menuconteiner {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  
+}
+.menu a {
+  text-decoration: none;
+}
+#carrossel {
+  background-color: lightgreen;
+  height: 300px;
+  width: 90%;
+  margin: auto;
+  margin-top: 15px;
+  margin-bottom: 50px;
+}
+#container {
+  display: flex;
+  flex-wrap: wrap;         
+  gap: 20px;               
+  margin: auto;
+  margin-bottom: 20px;
+  background-color: lightskyblue;
+  justify-content: center;  
+  align-items: center;
+  width: 90%;   
+  border: solid 1px black;  
+}
+.imagem {
+  background-color: mediumorchid;
+  border: solid 1px black;
+  height: 200px;
+  width: 300px;
+  text-align: center;
+  border-radius: 10px;
+  object-fit: cover;
+  margin: auto;
+  margin-top: 15px; 
+  margin-bottom: 15px;
+}
+#bannerImagem, #armario, #aspirador, #batedeira, #geladeira, #fogao, #maquinalavar, #microondas, #tv {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
